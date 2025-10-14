@@ -18,3 +18,8 @@ carpeta src - donde vive nuestro codigo fuente
 
 npm install -D parcel
 -el parametro -D es dependencia solo de desarrollo solo cuando estamos trabajando en la app no cuando ya la subimos a produccion en el servidor o donde la montemos.
+
+
+<!-- Modificacion en el package.json con parcel -->
+
+"source": "src/index.html" en vez de "main"........ esa linea cambia
